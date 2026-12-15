@@ -1,0 +1,8 @@
+{
+  "uuid": "parmak-gostergesi@local",
+  "name": "Fingerprint Overlay Window",
+  "description": "Displays an emerging fingerprint inside a black bottom-edge window on both the lock screen and desktop whenever fprintd requests a touch. Purely visual; does not touch authentication.",
+  "shell-version": ["51"],
+  "session-modes": ["user", "unlock-dialog"],
+  "version": 4
+}

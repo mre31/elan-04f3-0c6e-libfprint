@@ -1,0 +1,12 @@
+# Build artifacts & upstream tarballs
+build/
+src/
+rpm/
+dist/
+*.rpm
+*.tar.gz
+*.tar.xz
+*.log
+__pycache__/
+*.pyc
+.DS_Store
